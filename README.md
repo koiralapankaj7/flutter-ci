@@ -1,6 +1,6 @@
 # flutter-ci
 
-Blazing-fast, reusable GitHub Actions CI for Dart and Flutter repositories (both single-package repos and `packages/*/` monorepos).
+Reusable GitHub Actions CI for Dart and Flutter repositories (both single-package repos and `packages/*/` monorepos), with test bundling, balanced sharding, import-graph test selection, and LCOV merging.
 
 ## Features
 
